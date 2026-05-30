@@ -1,0 +1,14 @@
+//Item
+item.SSS.name=SampleStandSpawn
+item.jojobadv:StandArrow1002.name=StandArrow
+item.jojobadv:StandArrow3.name=StandArrow_Starplatinum
+
+item.ItemTimer.name=ItemTimer
+item.ItemAnitestEgg.name=ItemAnitestEgg
+
+//Key
+key.categories.JojosBAdv=JojoBAdv
+keyBinding.standspawn=SpawnStand
+keyBinding.standskill=Skill_1
+keyBinding.standskill2=Skill_2
+keyBinding.blockdestroy=Block_Break 

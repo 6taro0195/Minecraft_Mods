@@ -1,0 +1,13 @@
+//アイテム
+item.SSS.name=サンプルスタンド
+item.jojobadv:StandArrow1002.name=スタンドの矢
+item.jojobadv:StandArrow3.name=スタープラチナの矢
+
+item.ItemTimer.name=タイマー
+item.ItemAnitestEgg.name=AniTestエッグ
+//キー
+key.categories.JojosBAdv=ジョジョの奇妙な冒険
+keyBinding.standspawn=スタンドスポーン
+keyBinding.standskill=スキル1
+keyBinding.standskill2=スキル2
+keyBinding.blockdestroy=ブロックの破壊
